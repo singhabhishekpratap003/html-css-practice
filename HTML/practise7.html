@@ -1,0 +1,52 @@
+<html>
+<head>
+<style>
+#outer{
+height:1000px;
+width:100%;
+background-color:lightblue;
+display:grid;
+grid-template-columns:1fr 1fr 1fr 1fr;
+grid-template-rows:100px;
+}
+.header{
+height:100px;
+//width:500px;
+}
+.bg-red{
+background-color:red;
+}
+.bg-yellow{
+background-color:yellow;
+}
+.bg-aqua{
+background-color:aqua;
+}
+.bg-limegreen{
+background-color:limegreen;
+}
+.item1{
+grid-column:1/4;
+}
+.item2{
+grid-column:1/2;
+height:500px;
+}
+.item3{
+grid-column:2/4;
+height:500px;
+}
+.item4{
+grid-column:1/4;
+}
+</style>
+</head>
+<body>
+<div id="outer">
+<div class="header bg-aqua item1"></div>
+<div class="header bg-red item2"></div>
+<div class="header bg-yellow item3"></div>
+<div class="header bg-limegreen item4"></div>
+</div>
+</body>
+</html>

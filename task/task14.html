@@ -1,0 +1,185 @@
+<html>
+<head>
+<style>
+body{
+margin:0px;
+}
+.bg-yellow{
+background-color:yellow;
+}
+.bg-limegreen{
+background-color:limegreen;
+}
+.bg-aqua{
+background-color:aqua;
+}
+.bg-white{
+background-color:white;
+}
+.bg-blue{
+background-color:blue;
+}
+.bg-skyblue{
+background-color:skyblue;
+}
+#outer{
+height:100%;
+width:100%;
+display:grid;
+grid-template-rows:1fr 1fr 1fr 1fr 1fr;
+}
+.nav1>img{
+border-radius:50%;
+}
+.nav1>h1{
+display:inline;
+margin-left:10px;
+font-size:40px;
+}
+.nav1>ul{
+list-style-type:none;
+display:inline;
+}
+.nav1>ul>li{
+display:inline;
+margin:20px;
+font-size:20px;
+}
+.nav1>input{
+margin-left:50px;
+background-color:blue;
+width:100px;
+color:white;
+border-radius:20px 20px 20px 20px;
+}
+
+.nav2>img{
+border-radius:50%;
+}
+.nav2>h1{
+display:inline;
+margin-left:10px;
+font-size:40px;
+color:white;
+}
+.nav2>ul{
+list-style-type:none;
+display:inline;
+}
+.nav2>ul>li{
+display:inline;
+margin:30px;
+color:white;
+font-size:20px;
+}
+.nav4>img{
+border-radius:50%;
+}
+.nav4>h1{
+display:inline;
+font-size:40px;
+}
+.nav4>ul{
+list-style-type:none;
+background-color:lightgrey;
+display:inline;
+border-radius:25px 25px;
+margin-Left:150px;
+margin-Right:200px;
+}
+.nav4>ul>li{
+display:inline;
+margin-Right:30px;
+}
+.nav4>.img1{
+margin-Left:100px;
+}
+</style>
+</head>
+<body>
+<div id="outer">
+<div class="row1 bg-blue">
+<header>1. Classic Clean Header</header>
+<div class="nav1 bg-white">
+<img src="leaves.jpg" height="50px" width="50px" class="img1" />
+<h1>My Site</h1>
+<ul>
+<li>HOME</li>
+<li>About</li>
+<li>Services</li>
+<li>Portfolio</li>
+<li>Blog</li>
+<li>Contact</li>
+</ul>
+<input type="button" value="Get Started"/>
+</div>
+</div>
+<div class="row2 bg-aqua">
+<header>2. Dark Theame Header</header>
+<div class="nav2 bg-blue">
+<img src="leaves.jpg" height="50px" width="50px"/>
+<h1>My Site</h1>
+<ul>
+<li>HOME</li>
+<li>About</li>
+<li>Services</li>
+<li>Portfolio</li>
+<li>Blog</li>
+<li>Contact</li>
+</ul>
+<img src="leaves.jpg" height="50px" width="50px"/>
+</div>
+
+</div>
+<div class="row3 bg-yellow">
+<header>3. Minimal with Logo Left & Button Right</header>
+<div class="nav1 bg-white">
+<h1>My Site</h1>
+<ul>
+<li>HOME</li>
+<li>About</li>
+<li>Services</li>
+<li>Portfolio</li>
+<li>Blog</li>
+<li>Contact</li>
+</ul>
+<input type="button" value="Login"/>
+</div>
+</div>
+<div class="row4 bg-aqua">
+<header>3. Modern Card style Header</header>
+<div class="nav4 bg-white">
+<img src="leaves.jpg" height="40px" width="40px"/>
+<h1>My Site</h1>
+<ul>
+<li>HOME</li>
+<li>About</li>
+<li>Services</li>
+<li>Profile</li>
+<li>Contact</li>
+</ul>
+<img src="leaves.jpg" height="40px" width="40px"/>
+
+</div>
+</div>
+<div class="row5 bg-limegreen">
+
+<header>5. Image/Gradient Header</header>
+<div class="nav1 bg-skyblue">
+<img src="leaves.jpg" height="50px" width="50px" class="img1" />
+<h1>My Site</h1>
+<ul>
+<li>HOME</li>
+<li>About</li>
+<li>Services</li>
+<li>Portfolio</li>
+<li>Blog</li>
+<li>Contact</li>
+</ul>
+<input type="button" value="Get in touch"/>
+</div>
+
+</div>
+</div>
+</body>
+</html>
